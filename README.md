@@ -1,6 +1,6 @@
 # OV9281 Dual camera board
 
-Copyright (c) 2019-2023 [Antmicro](https://www.antmicro.com)
+Copyright (c) 2019-2025 [Antmicro](https://www.antmicro.com)
 
 ![](img/ov9281-board-photo.jpg)
 
@@ -26,7 +26,6 @@ The PCB design files were prepared in KiCad 6.x.
 The  main directory contains KiCad PCB project files, a LICENSE and a README. 
 The remaining files are stored in the following directories: 
 
-* `lib` - contains the component libraries 
 * `img` - contains graphics for this readme 
 * `assets` - contains visual assets for showcasing this design on [Open Hardware Portal](https://openhardware.antmicro.com).
 
