@@ -40655,9 +40655,9 @@
 		(at 312.42 179.07 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "4ec98058-d8f0-4c20-9bd2-317a65182f2f")
 		(property "Reference" "MP5"
 			(at 321.31 177.7999 0)
@@ -42100,9 +42100,9 @@
 		(at 345.44 179.07 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "9b99b052-df2c-4ef1-9777-8a89562e7ca6")
 		(property "Reference" "MP6"
 			(at 354.33 177.7999 0)

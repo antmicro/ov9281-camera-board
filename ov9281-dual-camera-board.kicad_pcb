@@ -257416,6 +257416,7 @@
 		(path "/4ec98058-d8f0-4c20-9bd2-317a65182f2f")
 		(sheetname "/")
 		(sheetfile "ov9281-dual-camera-board.kicad_sch")
+		(attr exclude_from_pos_files exclude_from_bom dnp)
 		(fp_line
 			(start -10 -2)
 			(end -7.6 -2)
@@ -267049,6 +267050,7 @@
 		)
 	)
 	(footprint "antmicro-footprints:Camera_Lens_20mm"
+		(locked yes)
 		(layer "B.Cu")
 		(uuid "00000000-0000-0000-0000-00005e45df6b")
 		(at 185.02 112.547)
@@ -267156,6 +267158,7 @@
 		(path "/9b99b052-df2c-4ef1-9777-8a89562e7ca6")
 		(sheetname "/")
 		(sheetfile "ov9281-dual-camera-board.kicad_sch")
+		(attr exclude_from_pos_files exclude_from_bom dnp)
 		(fp_line
 			(start -10 -2)
 			(end -7.6 -2)
